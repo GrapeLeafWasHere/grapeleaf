@@ -11,6 +11,8 @@ links :
 
 https://grapeleafbutcracked.atabook.org/
 
-https://picmix.com/user/nyanposting
+[https://www.roblox.com/users/6071895016/profile]
 
 https://grapeleaf.straw.page
+
+comic.studio/u/SuperBloxyGrape32
