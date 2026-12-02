@@ -15,4 +15,4 @@ https://grapeleafbutcracked.atabook.org/
 
 https://grapeleaf.straw.page
 
-comic.studio/u/SuperBloxyGrape32
+https://comic.studio/u/SuperBloxyGrape32
